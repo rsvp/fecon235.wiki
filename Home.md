@@ -35,7 +35,7 @@ Chat with fellow users at Gitter: https://gitter.im/rsvp/fecon235
 
 For issues, please visit https://github.com/rsvp/fecon235/issues -- but 
 better yet please consider fixing module bugs by 
-making a pull request https://git.io/fecon-pr
+making a pull request https://git.io/fecon235pr
 
 
 ### Q: How do I retrieve economic FRED data series not listed in fecon235?
@@ -90,4 +90,4 @@ See our `lib/yi_stocks.py` module for further details.
 
 - - - - 
 
-Revision date : 2017-04-24
+Revision date : 2017-05-01
