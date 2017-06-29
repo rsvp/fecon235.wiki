@@ -15,6 +15,50 @@ module called **fecon235.py**. Please see
 https://git.io/fecon-intro where details are given regarding its import.
 
 
+### Q: How do I INSTALL and start using fecon235?
+
+First: fork, clone, or download a copy of our project from GitHub.
+Here's the URL: https://github.com/rsvp/fecon235
+
+- Info on HOWTO fork: https://guides.github.com/activities/forking
+- Info on HOWTO clone: https://help.github.com/articles/cloning-a-repository
+
+Second: make sure your local fecon235 top directory is under the scope of
+your PYTHONPATH, a system variable. PYTHONPATH is used by the Python
+interpreter to determine which modules to load. 
+
+Third: The top-level module is customarily given the same name as the project.
+In our case, it conveniently unifies and exposes our essential lib modules.
+The following import style permits easy access to our functions:
+
+```
+    #  Call the MAIN module: 
+    from fecon235.fecon235 import *
+
+    #  This loose import style is acceptable only within 
+    #  interactive environments outside of any fecon235 packages.
+```
+
+The presence of \_\_init\_\_.py in a directory indicates it as a "*package*."
+The `nb` and `tests` directories are explicitly ***not*** packages.
+
+For python3 conformity, we have adopted absolute\_import throughout this project,
+and this feature is compatible with python2.7.
+
+To use fecon235 in other projects, here are some other styles:
+
+```
+    from fecon235 import fecon235 as fe
+    from fecon235.lib import yi_secform
+```
+
+If we had used the "*import as*" style in our notebooks,
+a function would require extra typing,
+e.g. fe.get() instead of plain get().
+Any lib module can be imported directly if specialized procedures are required.
+The third import example is used to parse SEC forms.
+
+
 ### Q: Where is the documentation for fecon235?
 
 The most current user documentation can be found in the `docs` directory, 
@@ -90,4 +134,4 @@ See our `lib/yi_stocks.py` module for further details.
 
 - - - - 
 
-Revision date : 2017-05-01
+Revision date : 2017-06-29
