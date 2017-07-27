@@ -1,18 +1,15 @@
-## Welcome to our wiki for Financial Economics!
+![fecon235-logo.jpg](https://git.io/fecon235logo)
+
 
 The main repository at GitHub is called **fecon235** 
 (shortcut https://git.io/fecon235) 
 where you will find README.md 
-for setting up the computational data tools.
+for an overview of the computational tools.
 
 The `lib` directory contains Python modules 
 with the high-level commands used in the notebooks. 
-If customization is required, these functions provide good templates 
-to access the core packages such as pandas, numpy, and matplotlib.  
-
-The essential modules are unified by the top-level 
-module called **fecon235.py**. Please see 
-https://git.io/fecon-intro where details are given regarding its import.
+The Jupyter notebooks in the `nb` directory https://git.io/fecon235nb
+serve as usage examples and templates for research.
 
 
 ### Q: How do I INSTALL and start using fecon235?
@@ -23,12 +20,21 @@ Here's the URL: https://github.com/rsvp/fecon235
 - Info on HOWTO fork: https://guides.github.com/activities/forking
 - Info on HOWTO clone: https://help.github.com/articles/cloning-a-repository
 
-Second: make sure your local fecon235 top directory is under the scope of
+Second: our project has external package dependencies which can be
+easily fulfilled by [Anaconda]. If you are new to the Python ecosystem,
+we would highly recommend that free distribution which includes Jupyter,
+IPython, numpy, pandas, matplotlib, etc.
+
+Third: make sure your local fecon235 top directory is under the scope of
 your PYTHONPATH, a system variable. PYTHONPATH is used by the Python
 interpreter to determine which modules to load. 
+We are currently compatible with both python2.7 and python3 series.
 
-Third: The top-level module is customarily given the same name as the project.
+Fourth: the top-level module is customarily given the same name as the project.
 In our case, it conveniently unifies and exposes our essential lib modules.
+Please see https://git.io/fecon-intro where details are given
+regarding its import.
+
 The following import style permits easy access to our functions:
 
 ```
@@ -67,10 +73,10 @@ however, the source code is thoroughly documented with comments.
 The best way to learn about the user-friendly code is to 
 pick a Jupyter notebook for a topic 
 which interests you, and then to work interactively with it for analysis.
-Please checkout the `nb` directory: https://git.io/fecon235nb
+Please see the `nb` directory: https://git.io/fecon235nb
 
 
-### Q: Are there online discussions?
+### Q: Are there online discussions? Help?
 
 Chat with fellow users at Gitter: https://gitter.im/rsvp/fecon235 
 
@@ -134,4 +140,7 @@ See our `lib/yi_stocks.py` module for further details.
 
 - - - - 
 
-Revision date : 2017-06-29
+Revision date : 2017-07-26
+
+[Anaconda]:     http://continuum.io/downloads "Anaconda Python distribution"
+
