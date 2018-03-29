@@ -29,6 +29,16 @@ through a third-party such as GitHub.
 
 > When you load an *untrusted* notebook, it won't display any output that can contain Javascript (or CSS). This is meant to make it safe to open a notebook to look at. If you run all the cells in a notebook, the output has all been generated on your computer from code you can see, so the notebook becomes trusted. If you're sure of where it comes from, you can also bypass this by marking it trusted directly. A trusted notebook can display HTML/Javascript/CSS when you open it, so it could immediately start running code on your computer.
 
+> Markdown cells are sanitised even for trusted notebooks, so they're safe.
+
+> Trust is based on signing the notebook content. So if you've had an identical notebook at some point which was trusted, another copy of the file will also be trusted even if it's a fresh download.
+
+### Reporting security bugs
+
+First, see if there is a similar open issue at https://github.com/jupyter/help/issues 
+then if necessary, create a new issue for a friendly response.
+
+For extremely serious bugs, contact security@ipython.org
 
 ---
 
